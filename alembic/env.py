@@ -5,10 +5,10 @@ from sqlalchemy.ext.asyncio import create_async_engine
 from alembic import context
 
 # Import every domain module's models package here so they register with
-# Base.metadata before autogenerate runs, e.g.:
-# from app.items.models import Item  # noqa: F401
+# Base.metadata before autogenerate runs.
 from app.base.config import settings
 from app.base.models import Base
+from app.items.models import Category, Item  # noqa: F401
 
 target_metadata = Base.metadata
 
