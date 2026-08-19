@@ -1,0 +1,8 @@
+exclude_dirs:
+  - tests
+  - test
+  - __pycache__
+  - .pytest_cache
+
+skips:
+  - B101  # assert_used - normal in test files

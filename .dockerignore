@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# IDE and development tools
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# OS files
+.DS_Store
+
+# Git
+.git/
+.gitignore
+.github/
+
+# Tests
+tests/
+
+# Docs
+docs/
+README.md
+
+# Environment files (never bake secrets into the image)
+.env*
+!.env.example
